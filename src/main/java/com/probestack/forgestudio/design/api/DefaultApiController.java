@@ -12,7 +12,7 @@ import org.slf4j.LoggerFactory;
 import com.probestack.forgestudio.design.service.DefaultService;
 import com.probestack.forgestudio.design.validation.GeneratedRequestValidator;
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-17T06:40:11.216987771Z[GMT]")
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-18T18:32:21.567233583Z[GMT]")
 @Controller
 @RequestMapping("${openapi.gdj.base-path:/adf}")
 public class DefaultApiController implements DefaultApi {
