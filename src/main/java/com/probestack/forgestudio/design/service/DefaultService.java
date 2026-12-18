@@ -1,6 +1,5 @@
 package com.probestack.forgestudio.design.service;
 
-import com.probestack.forgestudio.design.domain.repository.DefaultApiDomainRepository;
 import com.probestack.forgestudio.design.exception.ApiException;
 import com.probestack.forgestudio.design.logging.BusinessOperationEvent;
 import com.probestack.forgestudio.design.logging.BusinessOperationLogger;
@@ -20,13 +19,9 @@ import org.springframework.stereotype.Service;
  */
 @Service
 public class DefaultService {
-    private final DefaultApiDomainRepository defaultApiDomainRepository;
-
     private final BusinessOperationLogger businessOperationLogger;
 
-    public DefaultService(DefaultApiDomainRepository defaultApiDomainRepository,
-            BusinessOperationLogger businessOperationLogger) {
-        this.defaultApiDomainRepository = defaultApiDomainRepository;
+    public DefaultService(BusinessOperationLogger businessOperationLogger) {
         this.businessOperationLogger = businessOperationLogger;
     }
 

@@ -1,6 +1,6 @@
 {
   "info" : {
-    "_postman_id" : "600b75d7-1c7d-4570-8924-0f1870188c7d",
+    "_postman_id" : "face958d-77a4-4862-840a-51e918030079",
     "name" : "Gdj",
     "description" : "Generated Postman collection for gdj",
     "schema" : "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
@@ -374,7 +374,7 @@
           "value" : "application/json"
         } ],
         "cookie" : [ ],
-        "body" : "{\n  \"timestamp\" : \"2026-12-17T06:40:12.792463771Z\",\n  \"status\" : 400,\n  \"code\" : \"request_failed\",\n  \"userMessage\" : \"Request failed\",\n  \"systemMessage\" : \"Sample error for documentation purposes\",\n  \"path\" : \"{{baseUrl}}\",\n  \"correlationId\" : \"sample-correlation-id\"\n}"
+        "body" : "{\n  \"timestamp\" : \"2026-12-18T18:32:24.242408669Z\",\n  \"status\" : 400,\n  \"code\" : \"request_failed\",\n  \"userMessage\" : \"Request failed\",\n  \"systemMessage\" : \"Sample error for documentation purposes\",\n  \"path\" : \"{{baseUrl}}\",\n  \"correlationId\" : \"sample-correlation-id\"\n}"
       } ]
     } ]
   } ]

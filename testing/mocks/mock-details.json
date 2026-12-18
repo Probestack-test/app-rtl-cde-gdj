@@ -1,0 +1,41 @@
+{
+  "artifactId" : "gdj",
+  "resourceId" : "6b2263f0f78eb87e34ffe469",
+  "generatedAt" : "2026-12-18T18:32:25.409840974Z",
+  "mock" : {
+    "id" : "4d5766c2-c2ca-44d2-8b91-baf54cec2a4a",
+    "microserviceId" : null,
+    "specMetadataId" : "6b23791ca227745f183d04d8",
+    "apiSpecName" : "Gdj",
+    "name" : "mock-gdj",
+    "mockServiceName" : "mock-gdj",
+    "mockServerUrl" : "https://forgesphere.probestack.io/mock-api/v1/api/private-mocks/mock-56ac37fe",
+    "mockUrl" : "mock-56ac37fe",
+    "isPrivate" : true,
+    "delayMs" : 0,
+    "responseLatencyMs" : 0,
+    "requestCount" : 0,
+    "createdAt" : "2026-12-17T18:45:40.481Z",
+    "updatedAt" : "2026-12-17T18:45:40.853Z"
+  },
+  "endpoints" : [ {
+    "id" : "623bdd07-9b1a-4db8-a825-17293c1b6961",
+    "isActive" : true,
+    "request" : {
+      "method" : "GET",
+      "path" : "/items",
+      "bodySample" : null,
+      "validationMode" : "NONE",
+      "validationSchema" : null,
+      "validateMethod" : true
+    },
+    "response" : {
+      "status" : 200,
+      "headers" : {
+        "Content-Type" : "application/json"
+      },
+      "body" : "[\"string\"]",
+      "delayMs" : 0
+    }
+  } ]
+}

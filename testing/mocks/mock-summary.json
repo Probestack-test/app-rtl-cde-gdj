@@ -1,7 +1,7 @@
 {
   "artifactId" : "gdj",
-  "status" : "NO_MOCKS_FOUND",
-  "message" : "No mock services found for microserviceId",
-  "endpointCount" : 0,
-  "generatedAt" : "2026-12-17T06:40:13.578142795Z"
+  "status" : "CREATED",
+  "message" : "Mock collection generated",
+  "endpointCount" : 1,
+  "generatedAt" : "2026-12-18T18:32:25.412797579Z"
 }
