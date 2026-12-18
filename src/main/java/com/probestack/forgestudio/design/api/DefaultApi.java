@@ -23,7 +23,7 @@ import java.util.List;
 import java.util.Optional;
 import jakarta.annotation.Generated;
 
-@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-17T06:40:11.216987771Z[GMT]")@Validated
+@Generated(value = "org.openapitools.codegen.languages.SpringCodegen", date = "2026-12-18T18:32:21.567233583Z[GMT]")@Validated
 @Tag(name = "Default", description = "the Default API")
 public interface DefaultApi {
 
